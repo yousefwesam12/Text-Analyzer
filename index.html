@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body class="dark-mode">
+    <main class="container">
+        <header class="header">
+            <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode">
+              <i class='bx bx-moon'></i>
+            </button>
+            <h1>Text Analyzer</h1>
+            <p>Analyze your text and discover useful insights.</p>
+        </header>
+
+        <section class="analyzer">
+            <label for="text-input">Enter Your Text</label>
+
+            <textarea id="text-input" placeholder="Start typing or paste your text here..."></textarea>
+
+            <div class="actions">
+                <button id="analyze-btn">Analyze Text</button>
+                <button id="clear-btn" class="secondary-btn">Clear</button>
+            </div>
+        </section>
+
+        <section class="results">
+            <h2>Analysis Results</h2>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <span class="stat-label">Characters</span>
+                    <span class="stat-value" id="characters-count">0</span>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-label">Words</span>
+                    <span class="stat-value" id="words-count">0</span>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-label">Unique Words</span>
+                    <span class="stat-value" id="unique-words-count">0</span>
+                </div>
+
+                <div class="stat-card">
+                    <span class="stat-label">Longest Word</span>
+                    <span class="stat-value" id="longest-word">-</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="word-section">
+            <h2>Words List</h2>
+
+            <div class="word-box">
+                <p id="words-list">
+                    Your analyzed words will appear here...
+                </p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Text Analyzer &copy; 2026</p>
+        </footer>
+    </main>
+</body>
+</html>
